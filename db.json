@@ -19,6 +19,15 @@
   },
   "projects": {
     "creator1": [],
-    "creator2": []
+    "creator2": [
+      {
+        "id": 1796213078648,
+        "title": "f",
+        "media": "https://raw.githubusercontent.com/ezraputrashiloh-rgb/WebsitePortofolio/main/uploads/project_creator2_1796213075955_hasil1.jpeg",
+        "mediaType": "image",
+        "desc": "k",
+        "note": "t"
+      }
+    ]
   }
 }
