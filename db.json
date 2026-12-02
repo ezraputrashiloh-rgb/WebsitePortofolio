@@ -1,0 +1,24 @@
+{
+  "cover": {
+    "url": "https://raw.githubusercontent.com/ezraputrashiloh-rgb/WebsitePortofolio/main/uploads/cover_1796213007846_sasuke.jpg",
+    "title": "Studio Utama"
+  },
+  "profiles": {
+    "creator1": {
+      "name": "Ridho Aulia",
+      "role": "Lead UI/UX Designer",
+      "img": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+      "bio": "Berpengalaman merancang antarmuka produk digital berpusat pada pengguna."
+    },
+    "creator2": {
+      "name": "Shiloh Ezra",
+      "role": "Senior Fullstack Developer",
+      "img": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+      "bio": "Spesialis pengembangan arsitektur web modern dan optimasi backend."
+    }
+  },
+  "projects": {
+    "creator1": [],
+    "creator2": []
+  }
+}
